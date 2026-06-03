@@ -1,0 +1,64 @@
+AllCops:
+  NewCops: enable
+  Exclude:
+    - 'db/**/*'
+    - 'config/**/*'
+    - 'bin/*'
+
+# 1. COMILLAS SIMPLES
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
+
+# 2. INDENTADO DE 4 ESPACIOS
+Layout/IndentationWidth:
+  Width: 2
+
+Layout/IndentationConsistency:
+  EnforcedStyle: normal
+
+# Asegura 4 espacios en estructuras de control (if, case, etc.)
+Layout/IndentationStyle:
+  Width: 2
+
+# Asegura 4 espacios dentro de la definición de clases y módulos
+Layout/ClassAndModuleChildren:
+  Width: 2
+
+Layout/EmptyLineAfterMagicComment:
+  Enabled: false
+
+# 3. ELIMINAR ESPACIOS INNECESARIOS (Previene el ejemplo que diste)
+# Elimina espacios múltiples consecutivos entre palabras/operadores
+Layout/SpaceAroundOperators:
+  Enabled: true
+
+# Elimina espacios en blanco al final de cualquier línea
+Layout/TrailingWhitespace:
+  Enabled: true
+
+# Evita líneas vacías consecutivas (máximo 1 línea vacía permitida)
+Layout/EmptyLines:
+  Enabled: true
+
+# No permite líneas vacías al inicio o final del cuerpo de un bloque/método
+Layout/EmptyLinesAroundBlockBody:
+  Enabled: true
+Layout/EmptyLinesAroundMethodBody:
+  Enabled: true
+
+# Asegura que no haya espacios extras antes de un salto de línea en estructuras
+Layout/EmptyLinesAroundBeginBody:
+  Enabled: true
+
+# Desactivar una regla molesta por completo (ejemplo: comentarios obligatorios en clases)
+Style/Documentation:
+  Enabled: false
+
+Style/FrozenStringLiteralComment:
+  Enabled: false
+
+Naming/AccessorMethodName:
+  Enabled: false
+
+Metrics/MethodLength:
+  Max: 50
